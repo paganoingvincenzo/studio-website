@@ -3210,6 +3210,12 @@
     "date": "2025"
   },
   {
+    "id": "551",
+    "title": "Comunità Energetica Rinnovabile (CER), Domanda di connessione e Progettazione n. 2 Impianti Fotovoltaici da 100,00 kW a terra",
+    "location": "Zona Industriale di Dogliola SS650 SNC 66050 Dogliola (CH)",
+    "date": "2025"
+  },
+  {
     "id": "537",
     "title": "Asseverazione per SUPERBONUS 110% in edificio residenziale condominiale",
     "location": "Via Dante Alighieri n. 5 80032 Casamarciano (NA)",
@@ -3291,6 +3297,66 @@
     "id": "550",
     "title": "Domanda di connessione e Progettazione Impianto Fotovoltaico da 6,00 kW in edificio residenziale",
     "location": "Via San Marco n. 43 81040 Castel di Sasso (CE)",
+    "date": "2026"
+  },
+  {
+    "id": "552",
+    "title": "Progettazione termica in edificio scolastico",
+    "location": "Via Vittorio Emanuele III n. 96 80027 Frattamaggiore (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "553",
+    "title": "Progettazione Impianto Elettrico in edificio ad uso uffici",
+    "location": "Via Demetrio Moscato Loc. Cernicchiara snc 84125 Salerno (SA)",
+    "date": "2026"
+  },
+  {
+    "id": "554",
+    "title": "Domanda di connessione e Progettazione Impianto Fotovoltaico da 20,00 kW in capannone industriale",
+    "location": "Viale Don Salvatore Vitale snc 81036 San Cipriano d'Aversa (CE)",
+    "date": "2026"
+  },
+  {
+    "id": "555",
+    "title": "Progettazione Impianto Elettrico in edificio scolastico",
+    "location": "Via G. Ocone n. 109 82030 Ponte (BN)",
+    "date": "2026"
+  },
+  {
+    "id": "556",
+    "title": "Domanda di connessione e Progettazione Impianto Fotovoltaico da 4,56 kW in edificio residenziale",
+    "location": "Via Cupa Monti n. 47 80056 Ercolano (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "557",
+    "title": "Progettazione per adeguamento con installazione Controllore Centrale di Impianto (CCI) Impianto fotovoltaico da 999,00 kW in capannone industriale",
+    "location": "Via Nazionale snc 82030 Dugenta (BN)",
+    "date": "2026"
+  },
+  {
+    "id": "558",
+    "title": "Domanda di connessione e Progettazione Impianto Fotovoltaico da 290,88 kW in capannone industriale",
+    "location": "Via Giovanni Serrao n. 19 80022 Arzano (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "559",
+    "title": "Collaudo statico di manufatto presso complesso militare",
+    "location": "Via Madonna del Pantano snc 80014 Giugliano in Campania (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "560",
+    "title": "Domanda di connessione e Progettazione Impianto Fotovoltaico da 6,00 kW in edificio residenziale",
+    "location": "Via Madonna del Pantano n. 131 80014 Giugliano in Campania (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "561",
+    "title": "Progettazione architettonica e CILA in edificio residenziale",
+    "location": "Via Carlo Pisacane n. 29 80139 Napoli",
     "date": "2026"
   }
 ]
