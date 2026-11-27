@@ -8,11 +8,7 @@ type Project = {
 };
 
 export default function Projects() {
-  const sorted = [...(lavori as Project[])].sort((a, b) => {
-    if (a.date > b.date) return -1;
-    if (a.date < b.date) return 1;
-    return 0;
-  });
+  const sorted = [...(lavori as Project[])].sort((a, b) => b.date.localeCompare(a.date) || Number(b.id) - Number(a.id));
 
   const formatDate = (
     date: string,
