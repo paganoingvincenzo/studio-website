@@ -28,6 +28,7 @@ import pdf20 from '../assets/certifications/pdf20_page1.webp';
 import pdf21 from '../assets/certifications/pdf21_page1.webp';
 import pdf22 from '../assets/certifications/pdf22_page1.webp';
 import pdf23 from '../assets/certifications/pdf23_page1.webp';
+import pdf24 from '../assets/certifications/pdf24_page1.svg';
 
 /* Nuovi certificati */
 import apdf1 from '../assets/certifications/apdf1_page1.webp';
@@ -52,13 +53,31 @@ import apdf20 from '../assets/certifications/apdf20_page1.webp';
 
 /* Array SOLO IMMAGINI */
 const certifications = [
-  pdf21, pdf22, pdf23,
-  pdf4, pdf1, pdf2,
-  pdf9, pdf3, pdf8, pdf10,
-  pdf7, pdf5, pdf6,
-  pdf11, pdf12, pdf13, pdf14, pdf15, pdf16, pdf17, pdf18, pdf19, pdf20,
-  apdf1, apdf2, apdf3, apdf5, apdf6, apdf7, apdf8, apdf9, apdf10,
-  apdf11, apdf12, apdf13, apdf14, apdf15, apdf16, apdf17, apdf18, apdf19, apdf20
+  // 2026
+  pdf24, apdf11,
+  // 2025
+  apdf19, pdf6, pdf14,
+  // 2024
+  apdf1, pdf7, apdf10, apdf7, apdf8, apdf9, apdf15, pdf5,
+  apdf16, apdf14, apdf13, apdf18, apdf6, apdf12, apdf17,
+  // 2023
+  pdf3, pdf8, pdf9,
+  // 2022
+  pdf10, pdf11,
+  // 2021
+  pdf12,
+  // 2020
+  pdf13, pdf16,
+  // 2019
+  pdf2, pdf1,
+  // 2016
+  apdf3, pdf4,
+  // 2013
+  apdf2,
+  // 2011
+  pdf15, apdf5, apdf20,
+  // 2009
+  pdf23, pdf18, pdf19, pdf20, pdf21, pdf22, pdf17
 ];
 
 export default function Certifications() {
