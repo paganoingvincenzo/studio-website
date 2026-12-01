@@ -2897,7 +2897,7 @@
     "location": "Via Armando Virnicchi n. 120 80013 Casalnuovo di Napoli (NA)",
     "date": "2024"
   },
-    {
+  {
     "id": "485",
     "title": "Domanda di connessione e Progettazione n. 2 Impianti Fotovoltaici da 6,00 kW in edificio residenziale condominiale",
     "location": "Via Pietra Santa Maria n. 23 03039 Sora (FR)",
@@ -3221,19 +3221,19 @@
     "location": "Via Dante Alighieri n. 5 80032 Casamarciano (NA)",
     "date": "2026"
   },
-   {
+  {
     "id": "538",
     "title": "Pratica GSE per l’intervento di ammodernamento tecnologico per Impianto Fotovoltaico da 239,82  kW in capannone industriale",
     "location": "Contrada Boschetto n. 49 04010 Rocca Massima (LT)",
     "date": "2026"
   },
-   {
+  {
     "id": "539",
-    "title": "Diagnosi Energetica in complesso edilizio comunale",
+    "title": "Diagnosi energetica in edificio comunale",
     "location": "Piazza San Rocco n. 31 66050 Dogliola (CH)",
     "date": "2026"
   },
-   {
+  {
     "id": "540",
     "title": "Asseverazione per SUPERBONUS 110% in edificio residenziale condominiale",
     "location": "Via Adda n. 2 81036 San Cipriano d'Aversa (CE)",
@@ -3361,8 +3361,44 @@
   },
   {
     "id": "562",
-    "title": "Diagnosi Energetica in complesso edilizio residenziale",
-    "location": "Località Ariola-Palazzo SNC 84020 Romagnano al Monte (SA)",
+    "title": "Diagnosi energetica in complesso residenziale comunale",
+    "location": "Località Ariola-Palazzo snc 84020 Romagnano al Monte (SA)",
+    "date": "2026"
+  },
+  {
+    "id": "563",
+    "title": "Progettazione e Domanda di connessione per Impianto Fotovoltaico da 6,00 kW in edificio residenziale",
+    "location": "Via Veneto I Trav. n. 1 81030 Castel Volturno (CE)",
+    "date": "2026"
+  },
+  {
+    "id": "564",
+    "title": "Progettazione e Domanda di connessione per Impianto Fotovoltaico da 6,00 kW in edificio residenziale",
+    "location": "Via Torre Pacifico SNC 81030 Lusciano (CE)",
+    "date": "2026"
+  },
+  {
+    "id": "565",
+    "title": "Progettazione e Domanda di connessione per Seconda sezione di Impianto Fotovoltaico da 30,00 kW in edificio industriale",
+    "location": "Via Terragneta n. 90 80058 Torre Annunziata (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "566",
+    "title": "Progettazione e Comunicazione unica per Impianto fotovoltaico da 0,80 kW in edificio residenziale",
+    "location": "Via Antonio De Curtis n. 2 80048 Sant'Anastasia (NA)",
+    "date": "2026"
+  },
+  {
+    "id": "567",
+    "title": "Progettazione e Domanda di connessione per Impianto Fotovoltaico da 5,20 kW in edificio residenziale",
+    "location": "Via Santa Margherita n. 364 44123 Ferrara",
+    "date": "2026"
+  },
+  {
+    "id": "568",
+    "title": "Progettazione e Domanda di connessione per Ampliamento di Impianto Fotovoltaico in edificio residenziale",
+    "location": "Vico Giuseppe Garibaldi n. 21 81030 Parete (CE)",
     "date": "2026"
   }
 ]
