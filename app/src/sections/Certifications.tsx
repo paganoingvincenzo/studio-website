@@ -50,11 +50,12 @@ import apdf17 from '../assets/certifications/apdf17_page1.webp';
 import apdf18 from '../assets/certifications/apdf18_page1.webp';
 import apdf19 from '../assets/certifications/apdf19_page1.webp';
 import apdf20 from '../assets/certifications/apdf20_page1.webp';
+import apdf21 from '../assets/certifications/apdf21_page1.webp';
 
 /* Array SOLO IMMAGINI */
 const certifications = [
   // 2026
-  pdf24, apdf11,
+  apdf21, pdf24, apdf11,
   // 2025
   apdf19, pdf6, pdf14,
   // 2024
